@@ -1,0 +1,47 @@
+body {
+margin: 0;
+padding: 0;
+background: #111;
+color: #eee;
+font-family: 'Hiragino Sans', sans-serif;
+}
+
+
+header {
+padding: 20px;
+background: #222;
+text-align: center;
+}
+
+
+nav .btn {
+display: inline-block;
+margin: 5px;
+padding: 10px 20px;
+background: #444;
+color: #fff;
+text-decoration: none;
+border-radius: 6px;
+transition: 0.2s;
+}
+
+
+nav .btn:hover {
+background: #666;
+}
+
+
+.toc {
+padding: 20px;
+}
+
+
+.toc a {
+color: #9cf;
+text-decoration: none;
+}
+
+
+.toc a:hover {
+text-decoration: underline;
+}
